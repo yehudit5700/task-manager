@@ -1,0 +1,244 @@
+
+:host {
+  display: block;
+  direction: rtl;
+  font-family: Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: linear-gradient(135deg, #eef0ff, #e3f7ff, #f5eaff);
+}
+
+.login-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 580px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: white;
+  box-shadow: 0 25px 80px rgba(55, 65, 130, 0.15);
+}
+
+/* אזור המיתוג */
+
+.branding {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px;
+  color: white;
+  background: linear-gradient(145deg, #6155e8, #3987e8 65%, #27b8c7);
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 28px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 34px;
+  font-weight: bold;
+}
+
+.branding h1 {
+  margin: 0 0 35px;
+  font-size: 32px;
+  direction: ltr;
+  text-align: right;
+}
+
+.branding h2 {
+  margin: 0 0 15px;
+  font-size: 29px;
+  line-height: 1.4;
+}
+
+.branding p {
+  max-width: 300px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.decoration {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.decoration-one {
+  width: 250px;
+  height: 250px;
+  bottom: -100px;
+  left: -80px;
+}
+
+.decoration-two {
+  width: 180px;
+  height: 180px;
+  bottom: -65px;
+  left: -45px;
+}
+
+.decoration-three {
+  width: 100px;
+  height: 100px;
+  top: 35px;
+  left: 35px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* אזור ההתחברות */
+
+.login-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px 50px;
+}
+
+.welcome {
+  margin-bottom: 35px;
+}
+
+.welcome-label {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 7px 14px;
+  border-radius: 20px;
+  background: #eeedff;
+  color: #6155e8;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.welcome h2 {
+  margin: 0 0 12px;
+  color: #202944;
+  font-size: 30px;
+}
+
+.welcome p {
+  margin: 0;
+  color: #8991a5;
+  font-size: 15px;
+}
+
+.login-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-section label {
+  margin-bottom: 9px;
+  color: #343c55;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.login-section input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 23px;
+  border: 1px solid #e1e5ef;
+  border-radius: 12px;
+  outline: none;
+  background: #f9faff;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.login-section input:focus {
+  border-color: #7165e9;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(113, 101, 233, 0.1);
+}
+
+.login-section button {
+  padding: 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #6256e8, #3987e8);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.login-section button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(98, 86, 232, 0.25);
+}
+
+.login-section button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff0f0;
+  color: #c62828;
+  font-size: 14px;
+}
+
+.footer-text {
+  margin-top: 35px;
+  color: #a1a8b8;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* התאמה לטלפונים */
+
+@media (max-width: 750px) {
+  .login-page {
+    padding: 15px;
+  }
+
+  .login-card {
+    grid-template-columns: 1fr;
+  }
+
+  .branding {
+    padding: 30px;
+    min-height: 240px;
+  }
+
+  .branding h1 {
+    margin-bottom: 15px;
+    font-size: 25px;
+  }
+
+  .branding h2 {
+    font-size: 22px;
+  }
+
+  .branding p {
+    margin-bottom: 0;
+  }
+
+  .login-section {
+    padding: 35px 25px;
+  }
+}

@@ -1,0 +1,77 @@
+
+<div class="dashboard">
+
+  <header class="topbar">
+    <div class="logo">
+      <span class="logo-icon">✓</span>
+      <span>Task Manager</span>
+    </div>
+
+    <button class="logout-button" (click)="logout()">
+      התנתקות ↗
+    </button>
+  </header>
+
+  <main class="main-content">
+
+    <section class="welcome-section">
+      <div>
+        <span class="small-label">WORKSPACE</span>
+        <h1>שלום, ברוכים הבאים!</h1>
+        <p>הנה המקום שבו כל המשימות שלך מתחברות לתמונה אחת.</p>
+      </div>
+
+      <div class="welcome-decoration">✦</div>
+    </section>
+
+    <section class="stats-grid">
+
+      <div class="stat-card purple">
+        <div class="stat-icon">▦</div>
+        <p>כל המשימות</p>
+        <h2>{{ totalTasks }}</h2>
+        <span>המשימות במערכת</span>
+      </div>
+
+      <div class="stat-card blue">
+        <div class="stat-icon">◷</div>
+        <p>בתהליך</p>
+        <h2>{{ inProgressTasks }}</h2>
+        <span>משימות פעילות</span>
+      </div>
+
+      <div class="stat-card green">
+        <div class="stat-icon">✓</div>
+        <p>הושלמו</p>
+        <h2>{{ completedTasks }}</h2>
+        <span>משימות שהסתיימו</span>
+      </div>
+
+      <div class="stat-card orange">
+        <div class="stat-icon">⚑</div>
+        <p>פרויקטים</p>
+        <h2>{{ totalProjects }}</h2>
+        <span>הפרויקטים שלך</span>
+      </div>
+
+    </section>
+
+    <section class="content-card">
+      <div class="section-heading">
+        <div>
+          <h2>הפעילות שלך</h2>
+          <p>כל מה שצריך כדי להישאר בשליטה.</p>
+        </div>
+        <span class="status-badge">המערכת מוכנה</span>
+      </div>
+
+      <div class="empty-state">
+        <div class="empty-icon">✦</div>
+        <h3>מתחילים לעבוד!</h3>
+        <p>כאן יוצגו המשימות והפרויקטים שלך לאחר שנחבר את הנתונים מהשרת.</p>
+      </div>
+    </section>
+
+  </main>
+
+</div>
